@@ -22,15 +22,6 @@ export default function AboutMe() {
                             className="relative z-10 w-full max-h-[500px] object-cover object-top rounded-3xl shadow-2xl"
                         />
 
-                        <div className="absolute -bottom-8 -right-8 glass-card p-6 z-20 flex items-center gap-4">
-                            <div className="bg-primary/10 p-3 rounded-xl text-primary">
-                                <Award size={28} />
-                            </div>
-                            <div>
-                                <p className="text-3xl font-extrabold text-slate-800">7+</p>
-                                <p className="text-sm font-medium text-slate-500">سنوات خبرة</p>
-                            </div>
-                        </div>
                     </motion.div>
 
                     <motion.div

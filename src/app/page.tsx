@@ -4,7 +4,6 @@ import ServicesStats from '@/components/ServicesStats';
 import Process from '@/components/Process';
 import Testimonials from '@/components/Testimonials';
 import WhyMe from '@/components/WhyMe';
-import VideoShowcase from '@/components/VideoShowcase';
 import CaseStudies from '@/components/CaseStudies';
 import FAQ from '@/components/FAQ';
 import AboutMe from '@/components/AboutMe';
@@ -21,7 +20,6 @@ export default function Home() {
       <Process />
       <Testimonials />
       <WhyMe />
-      <VideoShowcase />
       <CaseStudies />
       <FAQ />
       <AboutMe />
